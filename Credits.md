@@ -16,3 +16,6 @@ Special thanks to the tools and technologies that made this project possible:
 <footer>
 &copy; 2026 Jhoana Almonidovar
 </footer>
+---
+
+🔙 Back to [Home](Home)
