@@ -13,3 +13,6 @@ These steps will prepare the robot for normal operation and allow users to begin
 <footer>
 &copy; 2026 Jhoana Almonidovar
 </footer>
+---
+
+🔙 Back to [Home](Home)
