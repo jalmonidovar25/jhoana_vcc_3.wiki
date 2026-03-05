@@ -1,4 +1,4 @@
-# Description
+# 📖 Description
 
 Happy Robots is a fictional technology project focused on creating friendly robots designed to help people in everyday life.
 
