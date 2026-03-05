@@ -1,4 +1,4 @@
-![Robot Banner](https://upload.wikimedia.org/wikipedia/commons/6/6f/Robot_icon.svg)
+![Robot](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 
 # 🤖 Happy Robots
 
