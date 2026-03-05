@@ -1,4 +1,4 @@
-# Contributing
+# 🤝 Contributing
 
 Contributions to the Happy Robots project are welcome.
 
