@@ -20,3 +20,6 @@ All contributions should follow the project guidelines and maintain the friendly
 <footer>
 &copy; 2026 Jhoana Almonidovar
 </footer>
+---
+
+🔙 Back to [Home](Home)
