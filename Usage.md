@@ -1,4 +1,4 @@
-# Usage
+# 🚀 Usage
 
 Happy Robots are designed to assist users with everyday activities and provide helpful interaction.
 
