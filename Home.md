@@ -35,3 +35,6 @@ The goal of the project is to design technology that improves daily life while r
 <footer>
 &copy; 2026 Jhoana Almonidovar
 </footer>
+---
+
+🔙 Back to [Home](Home)
