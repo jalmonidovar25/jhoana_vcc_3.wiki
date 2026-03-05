@@ -1,4 +1,4 @@
-![Happy Robots Banner](https://images.unsplash.com/photo-1581091870622-1e7b1e2b8f6f)
+![Robot Banner](https://upload.wikimedia.org/wikipedia/commons/6/6f/Robot_icon.svg)
 
 # 🤖 Happy Robots
 
