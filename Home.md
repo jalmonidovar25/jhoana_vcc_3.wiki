@@ -1,4 +1,3 @@
-![Happy Robot](https://upload.wikimedia.org/wikipedia/commons/3/3a/Robot_icon.svg)
 
 # 🤖 Happy Robots
 
