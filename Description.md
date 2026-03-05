@@ -9,3 +9,6 @@ These robots are designed to be approachable, safe, and easy to use. They are in
 <footer>
 &copy; 2026 Jhoana Almonidovar
 </footer>
+---
+
+🔙 Back to [Home](Home)
