@@ -1,4 +1,4 @@
-# Credits
+# 🎓 Credits
 
 The Happy Robots project was created as part of a Version Control & Collaboration course assignment.
 
