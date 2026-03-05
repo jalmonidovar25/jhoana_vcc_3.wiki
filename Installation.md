@@ -1,4 +1,4 @@
-# Installation
+# ⚙️ Installation
 
 To install the Happy Robots system, follow these steps:
 
