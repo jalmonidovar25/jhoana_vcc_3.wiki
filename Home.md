@@ -1,4 +1,4 @@
-# Assignment 1 Project Documentation
+# Assignment 3 Project Documentation
 
 ## Project Name
 Configuring a Git Repository on GitHub
