@@ -1,42 +1,38 @@
-# Assignment 3 Project Documentation
+![Happy Robots Banner](https://images.unsplash.com/photo-1581091870622-1e7b1e2b8f6f)
 
-## Project Name
-Configuring a Git Repository on GitHub
+# 🤖 Happy Robots
 
-## Table of Contents
-- Project Description
-- Installation
-- Usage
-- Contributing
-- Credits
-- License
+Welcome to the **Happy Robots Project Wiki**.
 
-## Project Description
-This project demonstrates how to configure a Git repository using Git, GitHub, and Visual Studio Code. The goal was to create a repository, track changes using Git, and push the project to GitHub successfully.
+Happy Robots is a fictional technology project focused on creating friendly robots designed to help people in everyday life.
 
-## Installation
-1. Install Git
-2. Install Visual Studio Code
-3. Configure Git with username and email
-4. Create a local repository
-5. Connect repository to GitHub
+---
 
-## Usage
-This project shows how to:
-- Initialize a repository
-- Add files using `git add`
-- Commit changes using `git commit`
-- Push files to GitHub using `git push`
+## 📚 Wiki Navigation
 
-## Contributing
-This project is for academic purposes. Contributions are not required.
+- [Description](Description)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Contributing](Contributing)
+- [Credits](Credits)
 
-## Credits
-Student: Jhoana Almonidovar  
-Course: Version Control & Collaboration  
-Instructor: Michael Lewis
+---
 
-## License
-This project uses the MIT License.
+## 🤖 Project Overview
 
-I chose the MIT License because it is a simple and permissive open-source license. It allows others to use, modify, and distribute my code freely while still giving me credit as the original author. It is widely used and easy to understand, which makes it a good choice for academic and collaborative projects.
+Happy Robots are designed to assist users with everyday tasks while creating a positive and friendly interaction experience.
+
+These robots can help with:
+
+- 🏠 Household reminders
+- 📚 Learning activities
+- 🤝 Friendly interaction
+- ⏰ Task assistance
+
+The goal of the project is to design technology that improves daily life while remaining simple and enjoyable to use.
+
+---
+
+<footer>
+&copy; 2026 Jhoana Almonidovar
+</footer>
